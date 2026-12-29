@@ -136,7 +136,7 @@ const (
 
 var _ encoding.BinaryUnmarshaler = new(DurationUnit)
 
-// String returns the string representation of this DataSizeUnit.
+// String returns the string representation of this DurationUnit.
 //
 //goland:noinspection GoMixedReceiverTypes
 func (d DurationUnit) String() string {

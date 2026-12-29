@@ -131,7 +131,7 @@ func (project *Project) Dependencies() *ProjectDependencies {
 	return project.dependencies
 }
 
-// LoadProject loads a project definition from the specified path directory.
+// LoadProject loads a project definition from the PklProject file at the specified path.
 func LoadProject(context context.Context, path string) (*Project, error) {
 	ev, err := NewEvaluator(context, PreconfiguredOptions)
 	if err != nil {
